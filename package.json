@@ -1,0 +1,29 @@
+{
+  "name": "opencode-subagent-vision",
+  "version": "0.1.0",
+  "description": "OpenCode TUI sidebar plugin: live stack of running subagents and their streaming output",
+  "type": "module",
+  "exports": {
+    "./tui": "./src/tui.tsx"
+  },
+  "files": [
+    "src"
+  ],
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "node --test test/*.test.ts"
+  },
+  "dependencies": {
+    "@opencode/plugin": "^2.4.5"
+  },
+  "peerDependencies": {
+    "@opencode/theme": "^2.4.5",
+    "@opentui/core": ">=0.8.0",
+    "@opentui/solid": ">=0.8.0",
+    "solid-js": "^1.9.12"
+  },
+  "devDependencies": {
+    "@types/node": "^24.10.0",
+    "typescript": "^5.9.3"
+  }
+}
