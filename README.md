@@ -26,20 +26,20 @@ The sidebar space is divided into equal-height horizontal bands: one agent fills
 
 ## Install
 
-The plugin is registered in `~/.config/opencode/cli.json`:
+Add it to the `plugins` array in `~/.config/opencode/cli.json`:
 
 ```jsonc
 {
   "plugins": [
     {
-      "package": "/home/radqnico/Projects/agents_plugin",
+      "package": "github:radqnico/opencode-agents-viewer",
       "options": { "tools": true, "reasoning": true, "title": true }
     }
   ]
 }
 ```
 
-Config changes apply live; run `/reload` if you want to force a full reload.
+OpenCode fetches the package from GitHub and applies the config changes live; run `/reload` if you want to force a full reload.
 
 ## Options
 
